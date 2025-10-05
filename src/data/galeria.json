@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "src": "https://images.unsplash.com/photo-1710425809311-cf306c7dbeb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGZlc3RpdmFsJTIwY2VsZWJyYXRpb258ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Festival tradicional de la comuna 1",
+    "titulo": "Tradiciones Vivas 1",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Plaza de Armas",
+    "fecha": "20 de septiembre, 2025"
+  },
+  {
+    "id": 2,
+    "src": "https://images.unsplash.com/photo-1667063122620-7cfa4b4b6aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdW5zZXQlMjBtb3VudGFpbiUyMHZpZXd8ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Atardecer desde el mirador 2",
+    "titulo": "Horizontes Dorados 2",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Mirador Cerro La Virgen",
+    "fecha": "15 de mayo, 2025"
+  },
+  {
+    "id": 3,
+    "src": "https://res.cloudinary.com/dxgkgqosh/image/upload/v1758336120/_DSC3133_gh7nrs.jpg",
+    "alt": "Ratata",
+    "titulo": "wataatatata 3",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Mirador Cerro La Virgen",
+    "fecha": "15 de mayo, 2025"
+  },
+  {
+    "id": 4,
+    "src": "https://images.unsplash.com/photo-1710425809311-cf306c7dbeb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGZlc3RpdmFsJTIwY2VsZWJyYXRpb258ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Festival tradicional de la comuna 4",
+    "titulo": "Tradiciones Vivas 4",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Plaza de Armas",
+    "fecha": "20 de septiembre, 2025"
+  },
+  {
+    "id": 5,
+    "src": "https://images.unsplash.com/photo-1710425809311-cf306c7dbeb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGZlc3RpdmFsJTIwY2VsZWJyYXRpb258ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Festival tradicional de la comuna 5",
+    "titulo": "Tradiciones Vivas 5",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Plaza de Armas",
+    "fecha": "20 de septiembre, 2025"
+  },
+  {
+    "id": 6,
+    "src": "https://images.unsplash.com/photo-1710425809311-cf306c7dbeb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGZlc3RpdmFsJTIwY2VsZWJyYXRpb258ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Festival tradicional de la comuna 6",
+    "titulo": "Tradiciones Vivas 6",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Plaza de Armas",
+    "fecha": "20 de septiembre, 2025"
+  },
+  {
+    "id": 7,
+    "src": "https://images.unsplash.com/photo-1710425809311-cf306c7dbeb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGZlc3RpdmFsJTIwY2VsZWJyYXRpb258ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Festival tradicional de la comuna 7",
+    "titulo": "Tradiciones Vivas 7",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Plaza de Armas",
+    "fecha": "20 de septiembre, 2025"
+  },
+  {
+    "id": 8,
+    "src": "https://images.unsplash.com/photo-1667063122620-7cfa4b4b6aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdW5zZXQlMjBtb3VudGFpbiUyMHZpZXd8ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Atardecer desde el mirador 8",
+    "titulo": "Horizontes Dorados 8",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Mirador Cerro La Virgen",
+    "fecha": "15 de mayo, 2025"
+  },
+  {
+    "id": 9,
+    "src": "https://res.cloudinary.com/dxgkgqosh/image/upload/v1758336120/_DSC3133_gh7nrs.jpg",
+    "alt": "Ratata",
+    "titulo": "wataatatata 9",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Mirador Cerro La Virgen",
+    "fecha": "15 de mayo, 2025"
+  },
+  {
+    "id": 10,
+    "src": "https://images.unsplash.com/photo-1710425809311-cf306c7dbeb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGZlc3RpdmFsJTIwY2VsZWJyYXRpb258ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Festival tradicional de la comuna",
+    "titulo": "Tradiciones Vivas 10",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Plaza de Armas",
+    "fecha": "20 de septiembre, 2025"
+  },
+  {
+    "id": 11,
+    "src": "https://images.unsplash.com/photo-1667063122620-7cfa4b4b6aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdW5zZXQlMjBtb3VudGFpbiUyMHZpZXd8ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "alt": "Atardecer desde el mirador",
+    "titulo": "Horizontes Dorados 11",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Mirador Cerro La Virgen",
+    "fecha": "15 de mayo, 2025"
+  },
+  {
+    "id": 12,
+    "src": "https://res.cloudinary.com/dxgkgqosh/image/upload/v1758336120/_DSC3133_gh7nrs.jpg",
+    "alt": "Ratata",
+    "titulo": "wataatatata 12",
+    "fotografo": "Joaquín C.M.",
+    "lugar": "Mirador Cerro La Virgen",
+    "fecha": "15 de mayo, 2025"
+  }
+]

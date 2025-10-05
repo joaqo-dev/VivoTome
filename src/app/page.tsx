@@ -1,103 +1,88 @@
-import Image from "next/image";
+// app/page.tsx
+"use client";
 
-export default function Home() {
+import { Header } from "@/components/Header";
+import { Hero } from "@/components/Hero";
+import { TouristAttractions } from "@/components/TouristAttractions";
+import { Gallery } from "@/components/Gallery";
+import { AboutUs } from "@/components/AboutUs";
+import { Footer } from "@/components/Footer";
+import { ContactForm } from "@/components/ContactForm";
+import { ModalWrapper } from "@/components/ModalWrapper";
+import React, { useEffect, useState } from "react"; // Asegúrate de importar React si no lo está
+
+// Acepta la prop 'modal' (el contenido del slot @modal)
+export default function HomePage({ modal }: { modal: React.ReactNode }) {
+  // Función simple para scroll a sección
+  useEffect(() => {
+    // Solo deshabilitar restauración automática de scroll
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+
+    return () => {
+      if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'auto';
+      }
+    };
+  }, []);
+
+  const handleScrollToSection = (id: string) => {
+    console.log('handleScrollToSection called with id:', id); // Debug log
+    
+    const preferredId = id === "lugares" ? "lugares-de-interes" : id;
+    const section = document.getElementById(preferredId) || document.getElementById(id);
+    
+    if (!section) {
+      console.log('Section not found for id:', id);
+      return;
+    }
+
+    console.log('Section found:', section); // Debug log
+
+    // Scroll suave simple
+    section.scrollIntoView({ 
+      behavior: 'smooth',
+      block: 'start'
+    });
+
+    // Agregar efecto visual
+    setTimeout(() => {
+      section.classList.add(
+        "ring-2",
+        "ring-primary/60",
+        "rounded-xl",
+        "transition-all"
+      );
+      setTimeout(() => {
+        section.classList.remove("ring-2", "ring-primary/60", "rounded-xl");
+      }, 600);
+    }, 300);
+  };
+
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <>
+      <div className="bg-background min-h-screen flex flex-col">
+        <Header onLinkClick={handleScrollToSection} />
+        <main className="flex-grow relative">
+          <Hero onScrollClick={() => handleScrollToSection("lugares")} />
+          <div id="lugares" className="scroll-mt-24">
+            <TouristAttractions />
+          </div>
+          <div id="galeria" className="scroll-mt-24">
+            <Gallery />
+          </div>
+          <AboutUs />
+          <ContactForm />
+        </main>
+        <Footer />
+      </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      {/* 🚀 ESTA LÍNEA ES CRÍTICA: Renderiza el contenido del modal aquí 🚀 */}
+      {modal}
+      
+      {/* Modal wrapper para manejar las rutas de lugares */}
+      <ModalWrapper />
+    </>
   );
 }

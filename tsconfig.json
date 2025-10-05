@@ -19,9 +19,21 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      // ✅ Next.js generalmente mapea @/ a la carpeta que contiene 'app' (aquí es 'src')
+      // Si Next.js maneja @/ -> ./src, solo necesitas:
+      "@/*": ["./src/*"],
+
+      // 🚀 Debes añadir esto para tus datos:
+      // Mapea @/data a la carpeta de datos dentro de src
+      "@/data/*": ["./src/data/*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  // 💡 Asegúrate de que tu `include` también refleje la carpeta `src`
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "src/next-env.d.ts",
+    ".next/types/**/*.ts"
+  ],
   "exclude": ["node_modules"]
 }

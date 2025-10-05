@@ -1,0 +1,204 @@
+[
+  {
+    "id": 1,
+    "titulo": "Playa Dorada",
+    "descripcion": "Una hermosa playa de arena dorada con aguas cristalinas. Perfecta para relajarse, nadar y disfrutar de actividades acuáticas en un entorno paradisíaco.",
+    "imagen_principal": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzZWNyZXQlMjBjb3ZlJTIwYmVhY2h8ZW58MXx8fHwxNzU3NjY3ODcyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Playas",
+    "zona": "Coliumo",
+    "rating": 4.8,
+    "galeria": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzZWNyZXQlMjBjb3ZlJTIwYmVhY2h8ZW58MXx8fHwxNzU3NjY3ODcyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "https://images.unsplash.com/photo-1520454974749-611b7248ffdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMGdvbGRlbiUyMHNhbmR8ZW58MXx8fHwxNzU3NjY3ODcxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "https://i.ytimg.com/vi/jvU_yPlIGg4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAbJSHy6L3gSLtsSiUqzgsgVflltQ",
+      "https://www.saladeprensa.cl/wp-content/uploads/2024/09/Tome7-scaled.jpg"
+    ],
+    "como_llegar": "para llegar debes tomar la ruta 160 desde Tomé hacia el sur, luego girar a la derecha en la señalización hacia Coliumo y seguir las indicaciones hasta la playa.",
+    "tips": "Lleva protector solar, agua y algo de comida, ya que las opciones en la playa pueden ser limitadas. También es recomendable llegar temprano para encontrar buen lugar.",
+    "contacto": "no",
+    "mapLink": "https://maps.app.goo.gl/zmLH7vBGHWnex1PN9"
+  },
+  {
+    "id": 2,
+    "titulo": "Piedra El Arco",
+    "descripcion": "Una formación rocosa icónica ubicada en la costa de Cocholgüe, Tomé, conocida por su particular forma que recuerda a un elefante o un gran arco natural. Tallada por la acción del viento y el mar, se ha convertido en un atractivo turístico y fotográfico imperdible, especialmente al atardecer. Desde allí se aprecian vistas únicas del océano Pacífico y de la caleta de pescadores que caracteriza al lugar.",
+    "imagen_principal": "/Galeria/1PiedraElefante/1.jpg",
+    "categoria": "Trekking",
+    "zona": "Cocholgüe",
+    "rating": 4.7,
+    "galeria": [
+      "/Galeria/1PiedraElefante/1.jpg",
+      "/Galeria/1PiedraElefante/2.jpg",
+      "/Galeria/1PiedraElefante/3.jpg",
+      "/Galeria/1PiedraElefante/4.jpg",
+      "/Galeria/1PiedraElefante/7.jpg",
+      "/Galeria/1PiedraElefante/6.jpg"
+    ],
+    "como_llegar": "Desde el centro de Tomé, se toma la ruta costera hacia la caleta de Cocholgüe, un trayecto de unos 20 minutos en vehículo. Al llegar a la caleta, se continúa caminando por la playa en dirección norte hasta encontrar un sendero costero que bordea los roqueríos. La caminata es de baja dificultad y dura entre 15 y 25 minutos, con vistas panorámicas al océano Pacífico. Al final del recorrido se encuentra la imponente formación rocosa conocida como El Elefante o El Arco, un lugar ideal para fotografías y contemplar el atardecer.",
+    "tips": [
+      "Estaciona en la caleta de Cocholgüe antes de iniciar la caminata.",
+      "Usa zapatillas cómodas, el sendero es rocoso y puede resbalar.",
+      "Lleva agua, protector solar y algo para abrigarte por el viento."
+    ],
+    "mapLink": "https://maps.app.goo.gl/kQZ5g8C5Yv64cdPR7"
+  },
+
+  {
+    "id": 3,
+    "titulo": "Mirador Panorámico",
+    "descripcion": "Las mejores vistas de toda la comuna desde este espectacular mirador. Ideal para fotografías y contemplar atardeceres inolvidables.",
+    "imagen_principal": "https://images.unsplash.com/photo-1622940198987-84b929f7fc83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2VuaWMlMjB2aWV3cG9pbnQlMjBsb29rb3V0fGVufDF8fHx8MTc1NzY2Mzg5NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Miradores",
+    "zona": "Tomé",
+    "rating": 4.8,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 4,
+    "titulo": "Plaza de Armas",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 5,
+    "titulo": "Plaza de Armas 5",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [
+      "https://images.unsplash.com/photo-1710425809311-cf306c7dbeb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGZlc3RpdmFsJTIwY2VsZWJyYXRpb258ZW58MXx8fHwxNzU3NjYzOTU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    ],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 6,
+    "titulo": "Plaza de Armas 6",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 7,
+    "titulo": "Plaza de Armas 7",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 8,
+    "titulo": "Plaza de Armas 8",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 9,
+    "titulo": "Plaza de Armas 9",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 10,
+    "titulo": "Plaza de Armas 10",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 11,
+    "titulo": "Plaza de Armas 11",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 12,
+    "titulo": "Plaza de Armas 12",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 13,
+    "titulo": "Plaza de Armas 13",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  },
+  {
+    "id": 14,
+    "titulo": "Plaza de Armas 14",
+    "descripcion": "El corazón de nuestra comuna, donde la historia cobra vida. Una hermosa plaza colonial rodeada de arquitectura tradicional y llena de actividades culturales.",
+    "imagen_principal": "https://images.unsplash.com/photo-1753642788782-572a35118061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXN0b3JpYyUyMHRvd24lMjBwbGF6YXxlbnwxfHx8fDE3NTc2NjM4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "categoria": "Cultural",
+    "zona": "Tomé",
+    "rating": 4.7,
+    "galeria": [],
+    "como_llegar": "...",
+    "tips": "...",
+    "contacto": "..."
+  }
+]
